@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Gou 的學習部落格
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: zh-TW
   baseUrl: Gou935.github.io/study-blog
   ignorePatterns:
     - private
@@ -155,6 +155,16 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: 文章目錄
+      folderClickBehavior: collapse
+      folderDefaultState: open
+      useSavedState: false
+      sort:
+        - folder
+        - by: date
+          direction: desc
+        - title
     layout:
       position: left
       priority: 50
@@ -187,7 +197,7 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
       priority: 30
@@ -226,8 +236,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/Gou935/study-blog
+        關於我: https://gou935.github.io/study-blog/關於我
+      message: 學雲端、學 Git，寫給未來的自己。
     layout:
       position: footer
       priority: 50
