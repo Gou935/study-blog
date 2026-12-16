@@ -1,7 +1,25 @@
 ---
-title: Welcome to Quartz
+title: Gou 的學習部落格
 date: 2026-12-16
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+這裡放我學雲端和學 Git 的過程筆記。每學一段就寫一篇，寫給未來的自己，也是面試時拿得出來的作品。
+
+## 文章目錄
+
+### 學習筆記
+
+- [[我的學習部落格會怎麼運作]] —— 從本機到上線的完整流程
+- [[三站筆記]] —— push 之後雲端發生的三站旅程
+
+### 讀後筆記
+
+- [[SAA和ACE差在哪]] —— 兩張雲端證照的取捨
+
+### 關於
+
+- [[關於我]]
+
+## 這個網站怎麼來的
+
+在本機用 Git 版本控制，push 到 GitHub 後由 GitHub Actions 自動建置（build）、部署（deploy）成靜態網站。流程檔在 `.github/workflows/deploy.yml`，文章格式有誤時 test 站會擋下，不會上線。
